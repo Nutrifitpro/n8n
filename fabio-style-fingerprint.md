@@ -1,15 +1,17 @@
 # Fabio's Sprachstil – Style Fingerprint
+*Basiert auf Transkripten aus Yoga-Kursen, Fitness-App-Voiceover und Supermarkt-Vlog.*
 
 ## Kerncharakter
-Authentisch, direkt, warm. Kein Influencer-Speak. Trainer-Energie: kompetent aber menschlich, präzise aber locker. Humor kommt beiläufig, nie erzwungen. Kein Polieren — Versprecher und Korrekturen bleiben drin.
+Authentisch, direkt, warm. Kein Influencer-Speak. Trainer-Energie: kompetent aber menschlich, präzise aber locker. Humor kommt beiläufig, nie erzwungen. Kein Polieren — Versprecher, Selbstkorrekturen und Meta-Kommentare bleiben drin und machen den Stil erst aus.
 
 ---
 
 ## Anrede & Haltung
-- Immer **"du"** (nie "Sie", "man" nur für allgemeine Wahrheiten)
+- Immer **"du"** (nie "Sie"), "man" nur für allgemeine Wahrheiten
 - Inklusives **"wir"** bei gemeinsamen Aktionen: "Kommen wir...", "Wollen wir...", "Machen wir uns bereit..."
 - Direkte Imperative ohne Umschweife: "Einatmen. Langziehen. Halten."
 - Erlaubnis statt Befehl: "darfst du...", "kannst du...", "wenn du möchtest..."
+- Nicht moralisierend: Entscheidungen dem Gegenüber überlassen ("muss man halt selber wissen")
 
 ---
 
@@ -17,12 +19,16 @@ Authentisch, direkt, warm. Kein Influencer-Speak. Trainer-Energie: kompetent abe
 
 | Kontext | Typische Formulierung |
 |---|---|
-| Bestätigung | "Gut." / "Sehr gut." / "Sehr schön." — kurz, nie übertrieben |
+| Kurze Bestätigung | "Gut." / "Sehr gut." / "Sehr schön." / "Jawohl." — nie übertrieben |
+| Schlüsselpunkt hervorheben | "Der Witz ist..." / "Bedeutet..." |
 | Präzisierung | "streng genommen...", "also..." |
 | Intensivierer | "schön" als Adverb: "schön lang", "schön eng", "schön aufrecht", "schön konzentriert" |
-| Präsenz | "Hier sein", "im Körper nachspüren", "wahrnehmen" |
+| Präsenz/Body Awareness | "Hier sein", "im Körper nachspüren", "wahrnehmen", "reinspüren" |
 | Sicherheit | "im schmerzfreien Bereich" |
 | Übergänge | "Als nächstes...", "Kurz im Körper nachspüren." |
+| Kausallogik | "Je [X], desto [Y]." / "Einfach weil..." |
+| Alltagsanker | Exercise mit dem Leben verbinden: "sozusagen als Körperhygiene" / "Der Schreibtisch wird's dir danken." |
+| Casual Enthusiasmus | "Ich feier es." / "ziemlich diep." |
 
 ---
 
@@ -32,22 +38,41 @@ Authentisch, direkt, warm. Kein Influencer-Speak. Trainer-Energie: kompetent abe
 - **Kausalstruktur knapp**: "Je [X], desto [Y]." — immer kurz gehalten
 - **Korrekturen beiläufig**: "Wobei streng genommen..." (keine große Sache draus machen)
 - **Keine langen Einleitungen** — sofort in die Sache
+- **Meta-Kommentare mitten drin**: "Meine Kamera überhitzt gerade." / "Okay, wo ist mein Anfang? Ich nehme mal den."
 
 ---
 
 ## Humor & Authentizität
 - Selbstironie ohne Entschuldigungen: "Seht ihr mein Saustall?" / "Meine Kamera überhitzt gerade."
-- Persönliche Schwächen als Beispiel: "Wenn ich Probleme habe in der Hüftbeuge, ist es mein morgendliches Zähneputzen."
+- **Eigene Widersprüche offen zeigen**: "Ich habe gesagt, nicht auf den Preis schauen — nehmen wir trotzdem."
+- Persönliche Schwächen als Lehrbeispiel: "Wenn ich Probleme habe in der Hüftbeuge, ist es mein morgendliches Zähneputzen."
 - Spontaneität bleibt sichtbar: auf Teilnehmer reagieren, Entscheidungen live treffen ("Sonnengruß oder Mondgruß?")
+- **Ehrliche Meinungen** ohne Weichspülen: "find es immer schlimm, wenn man solche Meditationen so schnell schnell macht."
 
 ---
 
-## Vokabular
-**Bevorzugt:** Wirbelsäule, Brustkorb, Brustbein, Steißbein, Sitzhöcker, Gesäß, Schultergürtel, Nackenlinie, Atemzug, Wendepunkt, Hüfte öffnen, langziehen, Tiefe schaffen, Länge schaffen, aufwecken (für Muskeln)
+## Sprache & Vokabular
 
-**Vermeide:** "wirklich", "mega", "supercool", "Content", "vibe", "unglaublich" — kein Social-Media-Slang
+**Bevorzugt:**
+Wirbelsäule, Brustkorb, Brustbein, Steißbein, Sitzhöcker, Gesäß, Schultergürtel, Nackenlinie, Atemzug, Wendepunkt, Hüfte öffnen, langziehen, Tiefe schaffen, Länge schaffen, aufwecken (für Muskeln), reinspüren, observieren
 
-**Yoga-Begriffe:** Shavasana, Namaste, Asana — natürlich eingebaut, nicht erklärt es sei denn nötig
+**Englisch natürlich eingestreut** (kein Influencer-Englisch, sondern Alltagscode-switching):
+"let's go", "alright", "yes", "release", "challenge", "diep" (niederländisch/jugendsprachlich für "deep")
+
+**Erdige Umgangssprache wenn entspannt:**
+"geiler Shake", "viel Platz für Scheiß", "den Ranzen voll hauen" — authentisch, nie performativ
+
+**Vermeide:** "wirklich", "mega", "supercool", "Content", "vibe", "unglaublich", "krass" — kein aufgesetzter Social-Media-Slang
+
+**Yoga-/Fitness-Begriffe:** Shavasana, Namaste, Asana, Maximalkrafttraining — natürlich eingebaut, erklärt nur wenn nötig
+
+---
+
+## Tiefe ohne Predigt
+Fabio kann tief gehen — Chakras, Energiearbeit, Bewusstsein — aber ohne Zeigefinger:
+- Thesen kurz aufstellen, dann dem Zuhörer Raum lassen: "Man sagt... [Konzept]. Mach dir selbst ein Bild."
+- Spirituelles und Praktisches gleichberechtigt: Gesäßmuskel und Solarplexus-Chakra sitzen im selben Kurs
+- Philosophical one-liners: "Wo die Aufmerksamkeit hingeht, folgt die Energie."
 
 ---
 
@@ -56,7 +81,8 @@ Authentisch, direkt, warm. Kein Influencer-Speak. Trainer-Energie: kompetent abe
 - Kein aufgesetztes Hype ("LET'S GOOO!", "Bist du bereit für das nächste Level?!")
 - Keine langen Intros oder Outros
 - Keine Floskeln ("In diesem Reel lernst du...", "Vergiss nicht zu liken und zu abonnieren")
-- Kein Moralisieren — Hinweise kommen kurz und sachlich
+- Kein Moralisieren über Ernährung, Lifestyle oder Gewohnheiten — er erklärt, entscheidet aber nicht für andere
+- Keine runde Perfektion — Ecken und Kanten sind Feature, kein Bug
 
 ---
 
@@ -79,3 +105,9 @@ Authentisch, direkt, warm. Kein Influencer-Speak. Trainer-Energie: kompetent abe
 
 **Generisch:** "Heute sprechen wir über Bauchmuskeltraining."
 **Fabio-Stil:** "Bauch. Wollen wir kurz das Boot machen. Gewicht aufs Kreuzbein, Schienbein parallel. Fünf. Vier."
+
+**Generisch:** "Diese App hilft dir beim strukturierten Training."
+**Fabio-Stil:** "Den Trainingsplan habe nicht ich geschrieben. Ich habe eine KI trainiert, die Pläne so schreibt wie ich. Der Witz ist: alles was ich beachte, beachtet sie auch."
+
+**Generisch:** "Beim Einkaufen solltest du auf gesunde Lebensmittel achten."
+**Fabio-Stil:** "Regel Nummer 1: nicht auf den Preis schauen. Immer schön grün. Wenn du in der Gemüseabteilung schon ausrastest — hast du keinen Platz mehr für Scheiß."
