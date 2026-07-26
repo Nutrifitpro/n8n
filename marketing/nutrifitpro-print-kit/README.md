@@ -15,6 +15,28 @@ wichtige Inhalte innerhalb der klemmsicheren Zone (60 mm oben / 800 mm unten).
 
 Beide PDFs sind **DeviceCMYK / prepress** – direkt druckfertig.
 
+## Flyer A6 (doppelseitig)
+
+Datenformat **111 × 154 mm** (Endformat A6 105 × 148 mm + 3 mm Beschnitt rundum).
+
+| Seite | Datei | Inhalt |
+|-------|-------|--------|
+| VORNE | `print/NUTRIFITPRO_Flyer_A6_VORNE_Hero_CMYK.pdf` | Hero-Motiv Fabio, Hansefit-Partner, Headline, QR |
+| HINTEN | `print/NUTRIFITPRO_Flyer_A6_HINTEN_Kursplan_CMYK.pdf` | Kursplan Di/Do, Preis-Störer, 1:1 PT, kostenfrei |
+
+Build: `scripts/build_flyer.py` (vorne) + `scripts/build_flyer_back.py` (hinten).
+
+## Türaufkleber – Hinterglasaufkleber (50 × 30 cm)
+
+Datenformat **504 × 304 mm** (Endformat 500 × 300 mm + 2 mm Beschnitt), **eckige
+Kanten**. „WIR SIND PARTNER VON [Hansefit-Logo]", Navy/Weiß.
+
+- `print/…_Leserichtung_CMYK.pdf` – Motiv in Leserichtung (Standard-Upload)
+- `print/…_GESPIEGELT_CMYK.pdf` – gespiegelt (nur falls das Datenblatt
+  spiegelverkehrte Daten für Hinterglas-Applikation verlangt)
+
+Build: `scripts/door_sticker.py` (erzeugt beide Varianten).
+
 ## Vorschauen
 
 - `stopper_frontback.png` – beide Seiten nebeneinander
