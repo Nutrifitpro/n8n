@@ -54,12 +54,12 @@ rect(hf_x,9.5,hf_w+2*p,hf_h+2*p,WHITE,r=1.5); img(hf_x+p,9.5+p,hf_w,hf_h,HF)
 # ---- Titel ----
 ctext(cx,28,"KLEINE GRUPPEN · 3–6 PERSONEN",4.4,W-2*M,TEAL,ls=0.3)
 ctext(cx,41,"KURSPLAN",13,W-2*M,WHITE,bold=False,ls=1.4)
-ctext(cx,48,"Yoga · Rücken-Fit · FitMix — mit Fabio",4.2,W-2*M,GREY,bold=False)
+ctext(cx,48,"Für alle Level · mit Fabio",4.6,W-2*M,WHITE,bold=False)
 
 # ---- Raster ----
 cols=["DIENSTAG","DONNERSTAG"]; rows=["17:30","18:45"]
-grid=[[(["Yoga"],"yoga"),(["Yoga"],"yoga")],
-      [(["Rücken","Fit"],"ruck"),(["FitMix"],"fit")]]
+grid=[[(["FitMix"],"fit"),(["Yoga"],"yoga")],
+      [(["Yoga"],"yoga"),(["FitMix"],"fit")]]
 cat={"yoga":(TEAL,0.16,TEAL,0.60),"fit":(WHITE,0.10,WHITE,0.42),"ruck":(TEAL_DK,0.26,TEAL_DK,0.75)}
 gx=M; gy=56; gw=W-2*M; labw=15.0; gap=3.0
 colw=(gw-labw-gap*len(cols))/len(cols)

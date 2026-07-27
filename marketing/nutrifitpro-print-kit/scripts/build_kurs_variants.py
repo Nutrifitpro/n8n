@@ -61,11 +61,11 @@ def build(t,outfile):
     # ---- eyebrow + Titel (leichter) + sub ----
     ctext(cx,TOP+112,"KLEINE GRUPPEN · 3–6 PERSONEN",25,W-2*M,t["accent"],ls=1.5)
     ctext(cx,TOP+176,"KURSPLAN",58,W-2*M,t["title"],bold=False,ls=6)
-    ctext(cx,TOP+212,"Yoga · Rücken-Fit · FitMix — mit Fabio",22,W-2*M,t["sub"],bold=False)
+    ctext(cx,TOP+212,"Für alle Level · mit Fabio",24,W-2*M,t["title"],bold=False)
     # ---- Raster (mehr Luft) ----
     cols=["DIENSTAG","DONNERSTAG"]; rows=["17:30","18:45"]
-    grid=[[(["Yoga"],"yoga"),(["Yoga"],"yoga")],
-          [(["Rücken","Fit"],"ruck"),(["FitMix"],"fit")]]
+    grid=[[(["FitMix"],"fit"),(["Yoga"],"yoga")],
+          [(["Yoga"],"yoga"),(["FitMix"],"fit")]]
     gx=M; gy=TOP+250; gw=W-2*M; labw=90.0; gap=16.0
     colw=(gw-labw-gap*len(cols))/len(cols)
     for j,d in enumerate(cols):
