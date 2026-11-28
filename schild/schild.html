@@ -17,7 +17,11 @@
   }
   .entries { position: absolute; top: 112mm; left: 61mm; }
   .entry { margin-bottom: 9mm; }
-  .name { font-weight: 500; font-size: 22pt; line-height: 1.15; }
+  .name { font-weight: 500; font-size: 22pt; line-height: 1.15; position: relative; }
+  .name::before {
+    content: ""; position: absolute; left: -9.5mm; top: 2.6mm;
+    width: 3.6mm; height: 3.6mm; background: #1d1d1b;
+  }
   .sub  { font-weight: 400; font-size: 17pt; line-height: 1.3; }
 </style>
 </head>
